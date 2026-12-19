@@ -3,9 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Even Keel</title>
+<title>Even Keel Privacy Policy</title>
 <meta name="description" content="Privacy policy for Even Keel. No servers, no accounts, no tracking, nothing collected.">
 <link rel="stylesheet" href="../style.css">
+<style>
+  nav { display: flex; flex-wrap: wrap; column-gap: 1.2rem; margin-bottom: 2rem; }
+  nav a { padding: .65rem 0; font-weight: 600; }
+  h2[id] { scroll-margin-top: 1rem; }
+  @media (prefers-color-scheme: light) { a { color: #086858; } }
+</style>
 </head>
 <body>
 <main>
@@ -18,9 +24,10 @@
 
 <p class="dates">
   <strong>Effective date:</strong> August 3, 2026<br>
-  <strong>Last updated:</strong> November 11, 2026
+  <strong>Last updated:</strong> December 19, 2026
 </p>
 
+<section class="contact">
 <h2>The short version</h2>
 <p>Even Keel has no servers. There is no account to create, nothing to
 sign up for, and no way for us to see what you spend. Everything you type stays
@@ -30,6 +37,15 @@ account.</p>
 We have no analytics, no advertising, no tracking, and no third-party code of
 any kind in the app.</p>
 
+</section>
+<nav aria-label="Privacy topics">
+  <a href="#storage">Storage</a>
+  <a href="#sharing">Sharing</a>
+  <a href="#age">Age checks</a>
+  <a href="#controls">Your controls</a>
+  <a href="#contact">Contact</a>
+</nav>
+
 <h2>Who this covers</h2>
 <p>This policy covers the Even Keel iPhone app published by Ren ("we",
 "us"). If you have a question about it, write to
@@ -38,7 +54,7 @@ any kind in the app.</p>
 <h2>What the app stores</h2>
 <p>Even Keel keeps whatever you choose to put into it:</p>
 <ul>
-  <li>Transactions — amount, date, place or description, category, and whether
+  <li>Transaction details including the amount, date, place or description, category, and whether
       it is a spend or income</li>
   <li>Optional notes and a mood tag on a transaction</li>
   <li>The names and colours you give the people in your budget</li>
@@ -50,7 +66,7 @@ any kind in the app.</p>
 <p>You never have to give us a name, an email address, a phone number, or a
 date of birth, because there is nowhere to send them.</p>
 
-<h2>Where it is stored</h2>
+<h2 id="storage">Where it is stored</h2>
 <p><strong>On your device.</strong> The app's records live in a database inside
 the app's own storage on your iPhone. That file is protected by iOS file
 encryption and cannot be read until the phone has been unlocked at least once
@@ -58,7 +74,7 @@ since it was switched on.</p>
 <p>Two limits on that worth knowing, because they are the difference between
 what file encryption does and what people often assume it does. It protects the
 file against someone who has your powered-off phone; it does not protect it
-against someone using your phone while it is unlocked — for that, turn on the
+against someone using your phone while it is unlocked. For that, turn on the
 app lock described under <strong>Your controls</strong>. And if you back your
 iPhone up to a computer without ticking "Encrypt local backup", the backup copy
 is not encrypted, so the safest thing is to leave that option on. Backups to
@@ -76,13 +92,12 @@ fields.</p>
 iOS Settings, the app keeps working and your budget simply stays on that one
 device.</p>
 
-<h2>Sharing a budget with other people</h2>
+<h2 id="sharing">Sharing a budget with other people</h2>
 <p>When you invite someone to a budget, the app creates a private iCloud share
 and gives you a link to send them however you like. We never see the link and
 are not involved in sending it.</p>
 <p>Anyone who accepts the invitation can see the budget's transactions, the
-people in it, the limits, and any notes or reactions on shared entries — the
-same things you can see. They can add and edit entries too. Only invite people
+people in it, the limits, and any notes or reactions on shared entries. They can add and edit entries too. Only invite people
 you would be comfortable showing your spending to.</p>
 <p>You can stop sharing at any time from the People screen. Removing someone
 revokes their access; if you leave a budget someone else owns, your copy is
@@ -96,14 +111,14 @@ exists.</p>
 private entry is still stored in your own private iCloud database along with
 the rest of your budget, so it will appear on your own other devices. It is
 private from other people, not from your Apple Account.</p>
-<p>Private entries are also included in any file you export — see below.</p>
+<p>Private entries are also included in any file you export.</p>
 
 <h2>Microphone and speech recognition</h2>
 <p>If you use the voice option to enter an amount, the app asks for permission
 to use the microphone and to use speech recognition.</p>
 <p>The app forces on-device recognition. Your speech is turned into text by
 your iPhone itself and is not sent to Apple's servers or anywhere else for
-processing. Audio is not recorded, saved, or kept — only the amount it
+processing. Audio is not recorded, saved, or kept. Only the amount it
 recognised is used, and only to fill in the field you were typing into. You can
 withdraw either permission at any time in iOS Settings; the rest of the app
 carries on working.</p>
@@ -114,8 +129,7 @@ and delivered by your own iPhone. No content is sent through any server, and we
 are not told whether you read them.</p>
 <p>Separately, the app registers for silent background notifications from
 iCloud. These carry no content and are never shown to you. Their only job is to
-let your phone know that one of your other devices — or someone you share a
-budget with — has changed something, so the budget updates promptly instead of
+let your phone know that one of your other devices or someone you share a budget with has changed something, so the budget updates promptly instead of
 waiting for the next time you open the app.</p>
 
 <h2>Exporting your data</h2>
@@ -136,7 +150,7 @@ private entries are in the file.</p>
   <li>Contain any analytics, crash reporting, advertising, or attribution
       code</li>
   <li>Contain any third-party SDK or library</li>
-  <li>Make any network request to any server we operate — we operate none</li>
+  <li>Make any network request to any server we operate</li>
   <li>Track you across apps or websites, or share anything for tracking
       purposes</li>
   <li>Sell or disclose personal information to anybody</li>
@@ -151,17 +165,14 @@ children included, because it does not collect personal information at all. It
 is not directed at children, and it has no chat, no social features, and no
 external links to unmoderated content.</p>
 
-<h2>Age checks where the law requires them</h2>
-<p>Some places — at the time of writing, the US states of Texas, Utah and
-Louisiana — require every app to confirm the age range of the people using it
-through the App Store. If iOS tells Even Keel that a law like this applies to
-you, the app asks iOS for your age range when it opens. Where the law requires
+<h2 id="age">Age checks where the law requires them</h2>
+<p>When iOS indicates that an age check is required, Even Keel asks iOS for
+your age range when you open the app. Where the law requires
 it, iOS supplies the range without asking you first.</p>
 <p>What the app gets is a range, such as "under 18" or "18 and over", and
 whether the App Store confirmed it. It never gets your birthdate. The range
 stays on your iPhone: it is kept in memory only while the app is open, and is
-never saved, synced to iCloud or sent anywhere. It is used for one thing —
-deciding whether a future significant change to the app needs a parent's or
+never saved, synced to iCloud or sent anywhere. The app uses it only to decide whether a future significant change to the app needs a parent's or
 guardian's approval, or needs to be shown to you, before you carry on. The app
 does not change what anyone can do in it based on age.</p>
 <p>The app does save one thing for this: a note of which significant changes
@@ -169,30 +180,30 @@ this device has already been through, so you are not asked about the same one
 twice. If iOS says no such law applies to you, the app never asks for your
 age.</p>
 
-<h2>Your controls</h2>
+<h2 id="controls">Your controls</h2>
 <ul>
-  <li><strong>Lock the app</strong> — the Data screen can require Face ID,
+  <li><strong>Lock the app.</strong> The Data screen can require Face ID,
       Touch ID, or your passcode before the app will open, at launch and again
       whenever it has been closed for more than a minute. It is off unless you
       turn it on. This is a door on the app rather than a second lock on the
       data: it stops someone who picks up your unlocked phone, and the file
-      underneath is encrypted with your device passcode either way</li>
-  <li><strong>See everything the app holds</strong> — export it from the Data
-      screen</li>
-  <li><strong>Delete one entry</strong> — swipe it away in the Log</li>
-  <li><strong>Delete everything</strong> — the Data screen has an erase option
+      underneath is encrypted with your device passcode either way.</li>
+  <li><strong>See everything the app holds.</strong> Export it from the Data
+      screen.</li>
+  <li><strong>Delete one entry.</strong> Swipe it away in the Log.</li>
+  <li><strong>Delete everything.</strong> The Data screen has an erase option
       that destroys the budget on that device and in your iCloud, guarded by
-      typing a confirmation. It cannot be undone</li>
-  <li><strong>Stop syncing</strong> — turn Even Keel off under iCloud in
-      iOS Settings</li>
-  <li><strong>Withdraw microphone or speech permission</strong> — iOS Settings,
-      at any time</li>
-  <li><strong>Remove the app</strong> — deleting it removes its local storage.
+      typing a confirmation. It cannot be undone.</li>
+  <li><strong>Stop syncing.</strong> Turn Even Keel off under iCloud in
+      iOS Settings.</li>
+  <li><strong>Withdraw microphone or speech permission.</strong> Change this in iOS Settings
+      at any time.</li>
+  <li><strong>Remove the app.</strong> Deleting it removes its local storage.
       Data already in your iCloud is managed through your Apple Account
-      settings</li>
+      settings.</li>
 </ul>
 <p>Because we hold no data about you, requests to access, correct, port, or
-delete "your data held by us" have nothing to act on — everything is already in
+delete "your data held by us" have nothing to act on. Everything is already in
 your hands. Residents of regions with data protection laws such as the GDPR or
 the CCPA retain their rights; they simply resolve to the controls above. We do
 not sell or share personal information, so there is no opt-out to offer.</p>
@@ -207,7 +218,7 @@ policies.</p>
 here and change the date at the top. If a change is significant, we will say so
 in the app's release notes rather than quietly editing the page.</p>
 
-<h2>Contact</h2>
+<h2 id="contact">Contact</h2>
 <p><a href="mailto:budgetog@icloud.com">budgetog@icloud.com</a></p>
 
 <footer>
